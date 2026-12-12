@@ -13,6 +13,7 @@ type(scope): description
 - First line ≤ 72 chars, all lowercase type/scope, imperative mood ("add", not "added"), no trailing period.
 - Types: `feat` `fix` `docs` `style` `refactor` `test` `chore` `perf` `ci` `build` `revert`.
 - Scope is optional. Common ones: `ui`, `pwa`, `deps`, `ci`, `docs`; any other short area name is fine.
+- Never use "Co-authored by" in your descriptions or commit messages
 
 ## Examples
 ```
